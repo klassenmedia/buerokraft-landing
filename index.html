@@ -7,7 +7,8 @@
   <meta name="description" content="BüroKraft geht ans Telefon, schreibt Angebote per Sprache, hält deine Kunden auf dem Laufenden und macht dein Büro vom Handy aus erledigt. Für SHK, Elektro, Solar & alle, die anpacken." />
   <meta property="og:title" content="BüroKraft — Aus Bürokratie wird BüroKraft" />
   <meta property="og:description" content="Die digitale Bürokraft für dein Handwerk: Telefon, Angebote, Termine, Kunden — erledigt." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232757c9'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='system-ui' font-weight='bold'>B</text></svg>" />
+  <!-- Favicon = der Mikro-Knopf aus der App (weißes Mikro auf BüroKraft-Blau) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='30%25' r='75%25'%3E%3Cstop offset='0' stop-color='%235a86ea'/%3E%3Cstop offset='1' stop-color='%23234fb8'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='12' cy='12' r='12' fill='url(%23g)'/%3E%3Cg transform='translate(12 12) scale(.62) translate(-12 -12)' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='9' y='3' width='6' height='11' rx='3'/%3E%3Cpath d='M5 11a7 7 0 0 0 14 0'/%3E%3Cpath d='M12 18v3'/%3E%3C/g%3E%3C/svg%3E" />
   <style>
     :root {
       --brand: #2757c9;
@@ -47,12 +48,14 @@
     }
     .nav-innen { display: flex; align-items: center; justify-content: space-between; height: 64px; }
     .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; text-decoration: none; color: var(--tinte); }
+    /* Logo = der Mikro-Knopf aus der App (rund, radiales Blau, weißes Mikro) */
     .logo-b {
-      width: 34px; height: 34px; border-radius: 10px; color: #fff;
-      display: grid; place-items: center; font-weight: 800;
+      width: 36px; height: 36px; border-radius: 50%; color: #fff;
+      display: grid; place-items: center;
       background: radial-gradient(circle at 50% 30%, var(--brand-hell), var(--brand-dunkel));
-      box-shadow: inset 0 2px 3px rgba(255,255,255,.4), 0 4px 10px -4px rgba(37,87,201,.6);
+      box-shadow: inset 0 2px 3px rgba(255,255,255,.4), inset 0 -3px 6px rgba(0,0,0,.22), 0 4px 10px -4px rgba(37,87,201,.6);
     }
+    .mikro-svg { width: 17px; height: 17px; stroke: #fff; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
     .knopf {
       display: inline-block; text-decoration: none; font-weight: 700;
       padding: 12px 22px; border-radius: 999px; color: #fff; font-size: .95rem;
@@ -167,7 +170,7 @@
 
   <nav>
     <div class="container nav-innen">
-      <a class="logo" href="#"><span class="logo-b">B</span> BüroKraft</a>
+      <a class="logo" href="#"><span class="logo-b"><svg class="mikro-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span> BüroKraft</a>
       <a class="knopf" href="#gespraech">Erstgespräch buchen</a>
     </div>
   </nav>
@@ -210,7 +213,7 @@
         </div>
         <div class="h-karte"><b>🎉 Angebot angenommen!</b> Familie Meyer hat zugesagt — 2.840 € netto.</div>
         <div class="h-nachricht">💬 Kunde: „Super, wir sind ab 14 Uhr zu Hause. Bis später!"</div>
-        <div class="h-mikro">🎙️</div>
+        <div class="h-mikro"><svg class="mikro-svg" style="width:22px;height:22px" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></div>
       </div>
     </div>
   </header>
@@ -326,47 +329,29 @@
     </div>
   </section>
 
-  <!-- Preise -->
+  <!-- Preise: bewusst EIN Paket — alles drin, eine Entscheidung. -->
   <section id="preise">
     <div class="container">
-      <p class="vorzeile">Preise</p>
-      <h2>Weniger als ein halber Bürotag im Monat.</h2>
-      <p class="sub">Alle Pakete: unbegrenzte Aufträge & Kunden, eigene Daten-Instanz in Deutschland, monatlich kündbar.</p>
-      <div class="preise">
-        <div class="preis">
-          <h3>Solo</h3>
-          <div class="betrag">299 € <small>/ Monat</small></div>
-          <ul>
-            <li>1–3 Mitarbeiter</li>
-            <li>Aufträge, Termine, Kundenportal</li>
-            <li>Angebots-KI & Sprach-Assistent</li>
-            <li>Beleg-KI → lexoffice</li>
-          </ul>
-          <a class="knopf hell" style="text-align:center" href="#gespraech">Gespräch buchen</a>
-        </div>
+      <p class="vorzeile">Preis</p>
+      <h2>Ein Paket. Alles drin. Eine Entscheidung.</h2>
+      <p class="sub">Ohne Paket-Vergleichen, ohne versteckte Aufpreise: Jeder Betrieb bekommt den vollen Funktionsumfang und die eigene Daten-Instanz in Deutschland.</p>
+      <div class="preise" style="grid-template-columns:minmax(0,520px);justify-content:center">
         <div class="preis mitte">
-          <span class="tag">Beliebt bei Teams</span>
-          <h3>Team</h3>
+          <span class="tag">Einführungspreis für die ersten Betriebe</span>
+          <h3>BüroKraft — komplett</h3>
           <div class="betrag">499 € <small>/ Monat</small></div>
+          <p style="font-size:.85rem;color:var(--grau-hell)">zzgl. MwSt. · monatlich kündbar · unbegrenzte Aufträge & Kunden</p>
           <ul>
-            <li>bis 10 Mitarbeiter</li>
-            <li>alles aus Solo</li>
-            <li>Einsatzplan & Urlaubsverwaltung</li>
-            <li>Lager, Fuhrpark & Wartungen</li>
-            <li>Push-Benachrichtigungen fürs Team</li>
+            <li>Dein ganzes Team — Monteure, Büro, Chef</li>
+            <li>Aufträge, Termine, Einsatzplan & Urlaubsverwaltung</li>
+            <li>Angebote einsprechen — die KI schreibt sie fertig</li>
+            <li>Kundenportal mit Sendungsverfolgung & Online-Annahme</li>
+            <li>Beleg-KI → lexoffice, digitale Abnahme mit Unterschrift</li>
+            <li>Lager, Fuhrpark, Wartungen & Push-Benachrichtigungen</li>
+            <li>Telefon-KI inklusive, sobald verfügbar</li>
+            <li>Persönliche Einrichtung & direkter Draht zu uns</li>
           </ul>
-          <a class="knopf" style="text-align:center" href="#gespraech">Gespräch buchen</a>
-        </div>
-        <div class="preis">
-          <h3>Betrieb</h3>
-          <div class="betrag">799 € <small>/ Monat</small></div>
-          <ul>
-            <li>ab 10 Mitarbeiter</li>
-            <li>alles aus Team</li>
-            <li>Telefon-KI (sobald verfügbar)</li>
-            <li>Priorität bei Wünschen & Support</li>
-          </ul>
-          <a class="knopf hell" style="text-align:center" href="#gespraech">Gespräch buchen</a>
+          <a class="knopf" style="text-align:center" href="#gespraech">Erstgespräch buchen</a>
         </div>
       </div>
       <p class="preis-anker">Zum Vergleich: Eine Teilzeit-Bürokraft kostet <b>1.500–2.500 € im Monat</b> — und hat Feierabend, Urlaub und Grippe. BüroKraft arbeitet durch.</p>
